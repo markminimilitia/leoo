@@ -1,0 +1,5 @@
+{
+  "name": "Flappy React Bird",
+  "description": "A classic Flappy Bird clone built with React, TypeScript, and Canvas API using the requested assets.",
+  "requestFramePermissions": []
+}
